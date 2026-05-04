@@ -1,4 +1,3 @@
-txtstreamlit
+streamlit
 nltk
 scikit-learn
-pickle5
