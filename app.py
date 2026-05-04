@@ -7,12 +7,12 @@ import nltk
 try:
     nltk.data.find('corpora/stopwords')
 except LookupError:
-    nltk.download('stopwords')
+    nltk.download('stopwords', quiet=True)
 
 try:
-    nltk.data.find('tokenizers/punkt')
+    nltk.data.find('tokenizers/punkt_tab')
 except LookupError:
-    nltk.download('punkt')
+    nltk.download('punkt_tab', quiet=True)
 
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
