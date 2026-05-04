@@ -1,3 +1,4 @@
-streamlit
+txtstreamlit
 nltk
-sklearn
+scikit-learn
+pickle5

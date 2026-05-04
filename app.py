@@ -45,9 +45,14 @@ def transform_text(text):
 
     return " ".join(y)
 
-# Load model and vectorizer
-tfidf = pickle.load(open('vectorizer.pkl', 'rb'))
-model = pickle.load(open('model.pkl', 'rb'))
+# Cache model and vectorizer loading
+@st.cache_resource
+def load_models():
+    tfidf = pickle.load(open('vectorizer.pkl', 'rb'))
+    model = pickle.load(open('model.pkl', 'rb'))
+    return tfidf, model
+
+tfidf, model = load_models()
 
 # Streamlit UI
 st.title("📱 Email/SMS Spam Classifier")
